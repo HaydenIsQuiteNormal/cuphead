@@ -1,4 +1,3 @@
-let DragonSprite: Sprite = null
 scene.setBackgroundImage(img`
     6666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666
     6666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666666
@@ -139,6 +138,5 @@ let CAMERA_LOCK = sprites.create(img`
     . . . . . . . . . . . . . . . . 
     . . . . . . . . . . . . . . . . 
     `, SpriteKind.Player)
-DragonSprite.setVelocity(0, 50)
-scene.cameraFollowSprite(DragonSprite)
-scaling.scaleByPercent(DragonSprite, -35, ScaleDirection.Uniformly, ScaleAnchor.Middle)
+CAMERA_LOCK.setVelocity(0, 50)
+scene.cameraFollowSprite(CAMERA_LOCK)
